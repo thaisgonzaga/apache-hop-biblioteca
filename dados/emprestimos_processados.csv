@@ -1,0 +1,6 @@
+id;livro;leitor;data_emprestimo;data_devolucao;preco_multa_dia;EmptyField_006;dias_emorestado
+1;Dom Casmurro     ;ANA SILVA  ;2025-06-01;2025-06-10;0.5;;7
+2;1984             ;BRUNO COSTA;2025-06-03;2025-06-08;0.5;;4
+3;O Cortiço        ;CARLA DIAS ;2025-06-05;;0.5;;
+4;A Hora da Estrela;ANA SILVA  ;2025-06-02;2025-06-20;0.5;;15
+5;Capitães da Areia;DANIEL LUZ ;2025-06-10;2025-06-14;0.5;;4

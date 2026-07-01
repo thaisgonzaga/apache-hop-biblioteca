@@ -1,0 +1,6 @@
+id,livro,leitor,data_emprestimo,data_devolucao,preco_multa_dia,
+1,Dom Casmurro,ana silva,2025-06-01,2025-06-10,0.50,
+2,1984,BRUNO COSTA,2025-06-03,2025-06-08,0.50,
+3,O Cortiço,carla dias,2025-06-05,,0.50,
+4,A Hora da Estrela,ana silva,2025-06-02,2025-06-20,0.50,
+5,Capitães da Areia,DANIEL LUZ,2025-06-10,2025-06-14,0.50
